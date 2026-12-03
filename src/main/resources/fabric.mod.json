@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "hackguard",
+  "version": "1.0.0",
+  "name": "HackGuard",
+  "description": "Blocks players using known cheat or hack client brands on join.",
+  "authors": [
+    "pubaqer-sys"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.hackguard.HackGuardMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
